@@ -88,11 +88,11 @@ I build research software for **livestock nutrition**, **farm management**, and 
 > Notes on livestock production, animal health, feed optimization, and agricultural technology.
 
 <!-- BLOG-POST-LIST:START -->
+- 📰 [Catatan Ternak Digital, Keputusan Peternak Masih Bergantung pada Data](https://catataninsani.wordpress.com/2026/12/03/artikel-blog-catatan-ternak-digital-keputusan-peternak-masih-bergantung-pada-data/) — *3 Desember 2026*
 - 📰 [Dua Puskeswan, Satu Masalah Reproduksi: Mengapa Angka Magetan dan Situbondo Tidak Bisa Disejajarkan](https://catataninsani.wordpress.com/2026/12/02/artikel-blog-dua-puskeswan-satu-masalah-reproduksi-mengapa-angka-magetan-dan-situbondo-tidak-bisa-disejajarkan/) — *2 Desember 2026*
 - 📰 [Jagung SPHP: Dua Angka yang Sering Disandingkan, Padahal Cakupannya Beda](https://catataninsani.wordpress.com/2026/12/01/artikel-blog-jagung-sphp-dua-angka-yang-sering-disandingkan-padahal-cakupannya-beda/) — *1 Desember 2026*
 - 📰 [Dua Angka Sapi Perah Tiba di Probolinggo, Dokumen Mana yang Menjadi Pegangan?](https://catataninsani.wordpress.com/2026/11/29/artikel-blog-dua-angka-sapi-perah-tiba-di-probolinggo-dokumen-mana-yang-menjadi-pegangan/) — *29 November 2026*
 - 📰 [Jagung SPHP Berangkat, Peternak Jatim Sudah Menerimanya?](https://catataninsani.wordpress.com/2026/11/28/artikel-blog-jagung-sphp-berangkat-peternak-jatim-sudah-menerimanya/) — *28 November 2026*
-- 📰 [Sapi Juara Ditawar Mahal, Berapa yang Pulang ke Peternak Situbondo?](https://catataninsani.wordpress.com/2026/11/27/artikel-blog-sapi-juara-ditawar-mahal-berapa-yang-pulang-ke-peternak-situbondo/) — *27 November 2026*
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read all articles](https://catataninsani.wordpress.com/) · 📡 [Subscribe via RSS](https://catataninsani.wordpress.com/feed/)
