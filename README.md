@@ -88,11 +88,11 @@ I build research software for **livestock nutrition**, **farm management**, and 
 > Notes on livestock production, animal health, feed optimization, and agricultural technology.
 
 <!-- BLOG-POST-LIST:START -->
+- 📰 [Volume Ekspor Peternakan Naik 30 Persen, Manfaat ke Produsen Belum Terbukti](https://catataninsani.wordpress.com/2026/12/08/artikel-blog-volume-ekspor-peternakan-naik-30-persen-manfaat-ke-produsen-belum-terbukti/) — *8 Desember 2026*
+- 📰 [Selisih Kecil yang Signifikan, Cukupkah untuk Mengganti Ransum?](https://catataninsani.wordpress.com/2026/12/07/artikel-blog-selisih-kecil-yang-signifikan-cukupkah-untuk-mengganti-ransum/) — *7 Desember 2026*
 - 📰 [Harga Babi Hidup dan Daging di Bali Berselisih, Angka Mana yang Dipakai Peternak?](https://catataninsani.wordpress.com/2026/12/06/artikel-blog-harga-babi-hidup-dan-daging-di-bali-berselisih-angka-mana-yang-dipakai-peternak/) — *6 Desember 2026*
 - 📰 [Empat Juta Dosis Vaksin PMK, Berapa Ternak yang Benar-Benar Terlindungi?](https://catataninsani.wordpress.com/2026/12/05/artikel-blog-empat-juta-dosis-vaksin-pmk-berapa-ternak-yang-benar-benar-terlindungi/) — *5 Desember 2026*
 - 📰 [Jagung Murah Belum Tentu Ransum Murah: Hitungan yang Perlu Dipegang Peternak Kecil](https://catataninsani.wordpress.com/2026/12/04/artikel-blog-jagung-murah-belum-tentu-ransum-murah-hitungan-yang-perlu-dipegang-peternak-kecil/) — *4 Desember 2026*
-- 📰 [Catatan Ternak Digital, Keputusan Peternak Masih Bergantung pada Data](https://catataninsani.wordpress.com/2026/12/03/artikel-blog-catatan-ternak-digital-keputusan-peternak-masih-bergantung-pada-data/) — *3 Desember 2026*
-- 📰 [Dua Puskeswan, Satu Masalah Reproduksi: Mengapa Angka Magetan dan Situbondo Tidak Bisa Disejajarkan](https://catataninsani.wordpress.com/2026/12/02/artikel-blog-dua-puskeswan-satu-masalah-reproduksi-mengapa-angka-magetan-dan-situbondo-tidak-bisa-disejajarkan/) — *2 Desember 2026*
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read all articles](https://catataninsani.wordpress.com/) · 📡 [Subscribe via RSS](https://catataninsani.wordpress.com/feed/)
