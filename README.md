@@ -88,11 +88,11 @@ I build research software for **livestock nutrition**, **farm management**, and 
 > Notes on livestock production, animal health, feed optimization, and agricultural technology.
 
 <!-- BLOG-POST-LIST:START -->
+- 📰 [Stok Daging Nataru Disebut Cukup: Apa yang Angka Distributor Belum Menjawab?](https://catataninsani.wordpress.com/2026/12/11/artikel-blog-stok-daging-nataru-disebut-cukup-apa-yang-angka-distributor-belum-menjawab/) — *11 Desember 2026*
 - 📰 [Telur Pulih ke Rp23.600, Jarak Rp2.900 ke HAP: Siapa yang Menutup Sisanya?](https://catataninsani.wordpress.com/2026/12/09/artikel-blog-telur-pulih-ke-rp23-600-jarak-rp2-900-ke-hap-siapa-yang-menutup-sisanya/) — *9 Desember 2026*
 - 📰 [Setelah 1.156 Babi Mati di Boven Digoel, Tiga Lapis Penjaga Sebelum ASF Sampai ke Merauke](https://catataninsani.wordpress.com/2026/12/09/artikel-blog-setelah-1-156-babi-mati-di-boven-digoel-tiga-lapis-penjaga-sebelum-asf-sampai-ke-merauke/) — *9 Desember 2026*
 - 📰 [Volume Ekspor Peternakan Naik 30 Persen, Manfaat ke Produsen Belum Terbukti](https://catataninsani.wordpress.com/2026/12/08/artikel-blog-volume-ekspor-peternakan-naik-30-persen-manfaat-ke-produsen-belum-terbukti/) — *8 Desember 2026*
 - 📰 [Selisih Kecil yang Signifikan, Cukupkah untuk Mengganti Ransum?](https://catataninsani.wordpress.com/2026/12/07/artikel-blog-selisih-kecil-yang-signifikan-cukupkah-untuk-mengganti-ransum/) — *7 Desember 2026*
-- 📰 [Harga Babi Hidup dan Daging di Bali Berselisih, Angka Mana yang Dipakai Peternak?](https://catataninsani.wordpress.com/2026/12/06/artikel-blog-harga-babi-hidup-dan-daging-di-bali-berselisih-angka-mana-yang-dipakai-peternak/) — *6 Desember 2026*
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read all articles](https://catataninsani.wordpress.com/) · 📡 [Subscribe via RSS](https://catataninsani.wordpress.com/feed/)
