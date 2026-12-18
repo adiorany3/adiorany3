@@ -88,11 +88,11 @@ I build research software for **livestock nutrition**, **farm management**, and 
 > Notes on livestock production, animal health, feed optimization, and agricultural technology.
 
 <!-- BLOG-POST-LIST:START -->
+- 📰 [Mengapa Harga Ayam Kaltim Masih Naik Meski Stok Dinilai Cukup?](https://catataninsani.wordpress.com/2026/12/18/artikel-blog-mengapa-harga-ayam-kaltim-masih-naik-meski-stok-dinilai-cukup/) — *18 Desember 2026*
 - 📰 [Mengapa Prognosis Surplus Telur Belum Menentukan Harga Peternak NTB](https://catataninsani.wordpress.com/2026/12/17/artikel-blog-mengapa-prognosis-surplus-telur-belum-menentukan-harga-peternak-ntb/) — *17 Desember 2026*
 - 📰 [Sampai Batas Mana Dedak dan Maggot Bisa Menggantikan Bahan Impor](https://catataninsani.wordpress.com/2026/12/16/artikel-blog-sampai-batas-mana-dedak-dan-maggot-bisa-menggantikan-bahan-impor/) — *16 Desember 2026*
 - 📰 [Harga Ayam Terpisah di Tiap Lapis, Margin Distributor Belum Terbaca](https://catataninsani.wordpress.com/2026/12/15/artikel-blog-harga-ayam-terpisah-di-tiap-lapis-margin-distributor-belum-terbaca/) — *15 Desember 2026*
 - 📰 [Seribu Ayam Belum Tentu Cukup Membuktikan Ransum Baru Lebih Baik](https://catataninsani.wordpress.com/2026/12/14/artikel-blog-seribu-ayam-belum-tentu-cukup-membuktikan-ransum-baru-lebih-baik/) — *14 Desember 2026*
-- 📰 [Dari Festival ke Kandang: Data Apa yang Perlu Dibuka Koperasi Pakan?](https://catataninsani.wordpress.com/2026/12/13/artikel-blog-dari-festival-ke-kandang-data-apa-yang-perlu-dibuka-koperasi-pakan/) — *13 Desember 2026*
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read all articles](https://catataninsani.wordpress.com/) · 📡 [Subscribe via RSS](https://catataninsani.wordpress.com/feed/)
