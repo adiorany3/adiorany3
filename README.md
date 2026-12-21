@@ -88,11 +88,11 @@ I build research software for **livestock nutrition**, **farm management**, and 
 > Notes on livestock production, animal health, feed optimization, and agricultural technology.
 
 <!-- BLOG-POST-LIST:START -->
+- 📰 [Koperasi Kambing-Domba Perlu Membuktikan Satu Hal: Harga Jual Peternak Naik](https://catataninsani.wordpress.com/2026/12/22/artikel-blog-koperasi-kambing-domba-perlu-membuktikan-satu-hal-harga-jual-peternak-naik/) — *22 Desember 2026*
 - 📰 [Ketika Susu Disebut Berkualitas: Aturan Setor yang Harus Terbuka di Situ Udik](https://catataninsani.wordpress.com/2026/12/20/artikel-blog-ketika-susu-disebut-berkualitas-aturan-setor-yang-harus-terbuka-di-situ-udik/) — *20 Desember 2026*
 - 📰 [Sebelum Mengaku Hemat: Audit Nota Jagung SPHP per Lot](https://catataninsani.wordpress.com/2026/12/19/artikel-blog-sebelum-mengaku-hemat-audit-nota-jagung-sphp-per-lot/) — *19 Desember 2026*
 - 📰 [Mengapa Harga Ayam Kaltim Masih Naik Meski Stok Dinilai Cukup?](https://catataninsani.wordpress.com/2026/12/18/artikel-blog-mengapa-harga-ayam-kaltim-masih-naik-meski-stok-dinilai-cukup/) — *18 Desember 2026*
 - 📰 [Mengapa Prognosis Surplus Telur Belum Menentukan Harga Peternak NTB](https://catataninsani.wordpress.com/2026/12/17/artikel-blog-mengapa-prognosis-surplus-telur-belum-menentukan-harga-peternak-ntb/) — *17 Desember 2026*
-- 📰 [Sampai Batas Mana Dedak dan Maggot Bisa Menggantikan Bahan Impor](https://catataninsani.wordpress.com/2026/12/16/artikel-blog-sampai-batas-mana-dedak-dan-maggot-bisa-menggantikan-bahan-impor/) — *16 Desember 2026*
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read all articles](https://catataninsani.wordpress.com/) · 📡 [Subscribe via RSS](https://catataninsani.wordpress.com/feed/)
