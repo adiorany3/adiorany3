@@ -88,11 +88,11 @@ I build research software for **livestock nutrition**, **farm management**, and 
 > Notes on livestock production, animal health, feed optimization, and agricultural technology.
 
 <!-- BLOG-POST-LIST:START -->
+- 📰 [Wonokromo, Cirebon, Lampung: Tiga Angka Nataru yang Tidak Bisa Dijumlahkan](https://catataninsani.wordpress.com/2026/12/25/artikel-blog-wonokromo-cirebon-lampung-tiga-angka-nataru-yang-tidak-bisa-dijumlahkan/) — *25 Desember 2026*
 - 📰 [Hibah FAO untuk Peternakan Dompu Bukan Cek Kosong: Apa yang Perlu Dibuka Peternak?](https://catataninsani.wordpress.com/2026/12/24/artikel-blog-hibah-fao-untuk-peternakan-dompu-bukan-cek-kosong-apa-yang-perlu-dibuka-peternak/) — *24 Desember 2026*
 - 📰 [Bantuan Bibit Ayam Gratis di Facebook, Tiga Pemeriksaan Sebelum Mengisi Formulir](https://catataninsani.wordpress.com/2026/12/23/artikel-blog-bantuan-bibit-ayam-gratis-di-facebook-tiga-pemeriksaan-sebelum-mengisi-formulir/) — *23 Desember 2026*
 - 📰 [Koperasi Kambing-Domba Perlu Membuktikan Satu Hal: Harga Jual Peternak Naik](https://catataninsani.wordpress.com/2026/12/22/artikel-blog-koperasi-kambing-domba-perlu-membuktikan-satu-hal-harga-jual-peternak-naik/) — *22 Desember 2026*
 - 📰 [Ketika Susu Disebut Berkualitas: Aturan Setor yang Harus Terbuka di Situ Udik](https://catataninsani.wordpress.com/2026/12/20/artikel-blog-ketika-susu-disebut-berkualitas-aturan-setor-yang-harus-terbuka-di-situ-udik/) — *20 Desember 2026*
-- 📰 [Sebelum Mengaku Hemat: Audit Nota Jagung SPHP per Lot](https://catataninsani.wordpress.com/2026/12/19/artikel-blog-sebelum-mengaku-hemat-audit-nota-jagung-sphp-per-lot/) — *19 Desember 2026*
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read all articles](https://catataninsani.wordpress.com/) · 📡 [Subscribe via RSS](https://catataninsani.wordpress.com/feed/)
